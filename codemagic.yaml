@@ -1,0 +1,19 @@
+workflows:
+  ios-unsigned:
+    name: iOS Unsigned Build
+    max_build_duration: 60
+    instance_type: mac_mini_m2
+    environment:
+      flutter: stable
+      xcode: latest
+      cocoapods: default
+    scripts:
+      - name: Enable SPM and get packages
+        script: |
+          flutter config --enable-swift-package-manager
+          flutter pub get
+      - name: Build iOS without codesign
+        script: |
+          flutter build ios --debug --no-codesign
+    artifacts:
+      - build/ios/iphoneos/**/*.app

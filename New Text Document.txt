@@ -1,0 +1,7 @@
+PASSWORD: Bridgew@2026
+FIRST AND LAST NAME: George Wango
+What is the name of your organizational unit?: Maasai Sports World
+What is the name of your organization?: Maasai Sports World
+What is the name of your City or Locality?: Nairobi
+What is the name of your State or Province?: Nairobi
+What is the two-letter country code for this unit?: KE

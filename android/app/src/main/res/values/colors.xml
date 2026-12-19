@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="splash_background">#B22222</color>
+    <color name="primary_red">#B22222</color>
+    <color name="primary_dark">#8B1A1A</color>
+    <color name="primary_gold">#C5A55A</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+	<color name="ic_launcher_background">#B22222</color>
+</resources>

@@ -8,10 +8,11 @@ workflows:
       xcode: latest
       cocoapods: default
     scripts:
-      - name: Enable SPM and get packages
+      - name: Disable SPM and get packages
         script: |
-          flutter config --enable-swift-package-manager
+          flutter config --no-enable-swift-package-manager
           flutter pub get
+          cd ios && pod install --repo-update && cd ..
       - name: Build iOS without codesign
         script: |
           flutter build ios --debug --no-codesign
